@@ -1,0 +1,154 @@
+{
+  "sportapi": {
+    "displayName": "SportAPI",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/sportapi/app-ads.txt"
+  },
+  "cricbuzz_cricket": {
+    "displayName": "Cricbuzz Cricket",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/cricbuzz_cricket/app-ads.txt"
+  },
+  "tank01_mlb": {
+    "displayName": "Tank01 MLB",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/tank01_mlb/app-ads.txt"
+  },
+  "cricket_live_line": {
+    "displayName": "Cricket Live Line",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/cricket_live_line/app-ads.txt"
+  },
+  "therundown": {
+    "displayName": "TheRundown",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/therundown/app-ads.txt"
+  },
+  "live_golf_data": {
+    "displayName": "Live Golf Data",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/live_golf_data/app-ads.txt"
+  },
+  "tennis_matchstat": {
+    "displayName": "Tennis MatchStat",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/tennis_matchstat/app-ads.txt"
+  },
+  "oddspapi": {
+    "displayName": "OddsPapi",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/oddspapi/app-ads.txt"
+  },
+  "wnba_api": {
+    "displayName": "WNBA Scores",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/wnba_api/app-ads.txt"
+  },
+  "free_live_football_data": {
+    "displayName": "Live Football Data",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/free_live_football_data/app-ads.txt"
+  },
+  "tennisapi_recodex": {
+    "displayName": "Tennis RecodeX",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/tennisapi_recodex/app-ads.txt"
+  },
+  "beer9": {
+    "displayName": "Beer9",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/beer9/app-ads.txt"
+  },
+  "myfitnesspal2": {
+    "displayName": "MyFitnessPal Search",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/myfitnesspal2/app-ads.txt"
+  },
+  "ai-nutritional-facts": {
+    "displayName": "AI Nutritional Facts",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/ai-nutritional-facts/app-ads.txt"
+  },
+  "tasty": {
+    "displayName": "Tasty",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/tasty/app-ads.txt"
+  },
+  "pizza-and-desserts": {
+    "displayName": "Pizza & Desserts",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/pizza-and-desserts/app-ads.txt"
+  },
+  "nutrition-by-api-ninjas": {
+    "displayName": "Nutrition by API-Ninjas",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/nutrition-by-api-ninjas/app-ads.txt"
+  },
+  "mcdonald-s-products-api": {
+    "displayName": "McDonald's Menu",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/mcdonald-s-products-api/app-ads.txt"
+  },
+  "recipe-by-api-ninjas": {
+    "displayName": "Recipe by API-Ninjas",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/recipe-by-api-ninjas/app-ads.txt"
+  },
+  "the-fork-the-spoon": {
+    "displayName": "TheFork Restaurants",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/the-fork-the-spoon/app-ads.txt"
+  },
+  "chinese-food-db": {
+    "displayName": "Chinese Food DB",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/chinese-food-db/app-ads.txt"
+  },
+  "edamam-nutrition-analysis": {
+    "displayName": "Edamam Nutrition",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/edamam-nutrition-analysis/app-ads.txt"
+  },
+  "upcfood": {
+    "displayName": "UPC Food",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/upcfood/app-ads.txt"
+  },
+  "plagiarism-checker-and-auto-citation-generator-multi-lingual": {
+    "displayName": "Plagiarism Checker",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/plagiarism-checker-and-auto-citation-generator-multi-lingual/app-ads.txt"
+  },
+  "bhagavad-gita3": {
+    "displayName": "Bhagavad Gita",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/bhagavad-gita3/app-ads.txt"
+  },
+  "numbers-1": {
+    "displayName": "Number Facts",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/numbers-1/app-ads.txt"
+  },
+  "learn-to-read-and-write-japanese-kanji": {
+    "displayName": "Kanji Alive",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/learn-to-read-and-write-japanese-kanji/app-ads.txt"
+  },
+  "udemy-paid-courses-for-free-api": {
+    "displayName": "Udemy Free Courses",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/udemy-paid-courses-for-free-api/app-ads.txt"
+  },
+  "uncovered-treasure": {
+    "displayName": "Uncovered Treasure",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/uncovered-treasure/app-ads.txt"
+  },
+  "collection-for-coursera-courses": {
+    "displayName": "Coursera Collection",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/collection-for-coursera-courses/app-ads.txt"
+  },
+  "random-words5": {
+    "displayName": "Random Words",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/random-words5/app-ads.txt"
+  },
+  "urban-dictionary7": {
+    "displayName": "Urban Dictionary",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/urban-dictionary7/app-ads.txt"
+  },
+  "photomath1": {
+    "displayName": "Photomath Solver",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/photomath1/app-ads.txt"
+  },
+  "tafqit": {
+    "displayName": "Tafqit",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/tafqit/app-ads.txt"
+  },
+  "ted-talks-api": {
+    "displayName": "TED Talks",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/ted-talks-api/app-ads.txt"
+  },
+  "paid-udemy-course-for-free": {
+    "displayName": "Udemy Free Coupons",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/paid-udemy-course-for-free/app-ads.txt"
+  },
+  "periodictable": {
+    "displayName": "Periodic Table",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/periodictable/app-ads.txt"
+  },
+  "online-quran-api": {
+    "displayName": "Online Quran",
+    "appAdsTxt": "https://zainseafoamios.github.io/apps/online-quran-api/app-ads.txt"
+  }
+}
